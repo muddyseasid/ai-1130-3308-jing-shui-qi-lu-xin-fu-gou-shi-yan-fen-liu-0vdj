@@ -1,0 +1,93 @@
+{
+  "households": [
+    {
+      "key": "A16",
+      "plan": "active",
+      "valid_since": 1
+    },
+    {
+      "key": "B22",
+      "plan": "active",
+      "valid_since": 2
+    },
+    {
+      "key": "C13",
+      "plan": "active",
+      "valid_since": 2
+    },
+    {
+      "key": "D02",
+      "plan": "active",
+      "valid_since": 3
+    },
+    {
+      "key": "E09",
+      "plan": "active",
+      "valid_since": 4
+    },
+    {
+      "key": "F91",
+      "plan": "expired",
+      "valid_since": 1
+    },
+    {
+      "key": "G19",
+      "plan": "active",
+      "valid_since": 3
+    },
+    {
+      "key": "H14",
+      "plan": "active",
+      "valid_since": 3
+    }
+  ],
+  "revision": "refill-hh-4",
+  "allocation": 0.5,
+  "enabled": true,
+  "arrivals": [
+    {
+      "home": "A16",
+      "at": 9,
+      "device": "app"
+    },
+    {
+      "home": "A16",
+      "at": 10,
+      "device": "web"
+    },
+    {
+      "home": "B22",
+      "at": 9,
+      "device": "app"
+    },
+    {
+      "home": "C13",
+      "at": 9,
+      "device": "web"
+    },
+    {
+      "home": "D02",
+      "at": 9,
+      "device": "web"
+    },
+    {
+      "home": "E09",
+      "at": 9,
+      "device": "app"
+    },
+    {
+      "home": "G19",
+      "at": 9,
+      "device": "app"
+    },
+    {
+      "home": "H14",
+      "at": 9,
+      "device": "app"
+    }
+  ],
+  "as_of": 12,
+  "minimum_sample": 20,
+  "srm_cutoff": 6.635,
+  "quota": 200
+}
